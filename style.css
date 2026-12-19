@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.info-box {
+    background: #f0f0f0;
+    padding: 12px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.info-box h3 {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.info-box span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #764ba2;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 20px auto;
+}
+
+.card {
+    height: 75px;
+    background: #1f3a5f;
+    color: white;
+    border-radius: 8px;
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.2s;
+}
+
+.card:hover {
+    background: #315b8d;
+}
+
+.card.open {
+    background: #e8a317;
+}
+
+.card.done {
+    background: #2e9e5b;
+    cursor: default;
+}
+
+#restartBtn {
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#restartBtn:hover {
+    background: #5b3680;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #2e9e5b;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 15px;
+    }
+
+    .card {
+        height: 60px;
+        font-size: 22px;
+    }
+}
