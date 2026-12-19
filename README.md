@@ -5,7 +5,7 @@ A fun and interactive Memory Card Matching Game built using HTML, CSS, and JavaS
 
 ## 🌐 Live Demo
 
-Coming Soon!
+https://adhhilley.github.io/Memory-Card-Game/
 
 ## 📌 About The Project
 
